@@ -21,7 +21,7 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Extract Android project
+      - name: Extract project
         run: |
           ZIP_FILE=$(find . -maxdepth 1 -name '*.zip' | head -1)
           unzip -q "$ZIP_FILE" -d project
